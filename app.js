@@ -54,18 +54,49 @@ Complete the exercise in the space below:
 */
 
 
-function isCharAVowel (charEval) {
-        if (charEval ==='a'|| 
-            charEval ==='e'|| 
-            charEval ==='i'|| 
-            charEval ==='o'|| 
-            charEval ==='u')
-            return true
-        else 
-            return false
-    }
-    
+// function isCharAVowel (charEval) {
+//         if (charEval ==='a'|| 
+//             charEval ==='e'|| 
+//             charEval ==='i'|| 
+//             charEval ==='o'|| 
+//             charEval ==='u')
+//             return true
+//         else 
+//             return false
+//     }
+// console.log('Exercise 3 Result:', isCharAVowel('a'))
 
 
-console.log('Exercise 3 Result:', isCharAVowel('a'))
+/*
+Exercise 4: generateEmail()
+
+Create a function named generateEmail. It should take two strings: 
+a name and a domain. It should return a simple email address.
+
+Example: generateEmail('johnsmith', 'example.com') 
+should return 'johnsmith@example.com'.
+
+Complete the exercise in the space below:
+*/
+// function generateEmail (name, domain) {
+//     return name + "@" + domain
+// }
+
+// console.log('Exercise 4 Result:', generateEmail("johnsmith", "example.com"));
+
+/*
+Exercise 5: greetUser()
+
+Define a function called greetUser. It should take a name and a 
+time of day (morning, afternoon, evening) and return a personalized 
+greeting.
+
+Example: greetUser('Sam', 'morning') should return "Good morning, Sam!"
+
+Complete the exercise in the space below:
+*/
+
+
+
+console.log('Exercise 5 Result:', greetUser("Sam", "morning"));
 
